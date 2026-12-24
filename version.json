@@ -1,1 +1,19 @@
-{"version":"0.11.4","releasedAt":"2026-12-25","notes":"Self-update dari panel: popup update, unduh+verifikasi sha256, backup, restart, rollback otomatis bila health gagal.","downloadParts":["https://raw.githubusercontent.com/wsatriyadi/blogsai-server-version/main/app-linux-amd64.part-00","https://raw.githubusercontent.com/wsatriyadi/blogsai-server-version/main/app-linux-amd64.part-01","https://raw.githubusercontent.com/wsatriyadi/blogsai-server-version/main/app-linux-amd64.part-02","https://raw.githubusercontent.com/wsatriyadi/blogsai-server-version/main/app-linux-amd64.part-03","https://raw.githubusercontent.com/wsatriyadi/blogsai-server-version/main/app-linux-amd64.part-04","https://raw.githubusercontent.com/wsatriyadi/blogsai-server-version/main/app-linux-amd64.part-05","https://raw.githubusercontent.com/wsatriyadi/blogsai-server-version/main/app-linux-amd64.part-06","https://raw.githubusercontent.com/wsatriyadi/blogsai-server-version/main/app-linux-amd64.part-07","https://raw.githubusercontent.com/wsatriyadi/blogsai-server-version/main/app-linux-amd64.part-08","https://raw.githubusercontent.com/wsatriyadi/blogsai-server-version/main/app-linux-amd64.part-09"],"sha256":"a8cc7fbcd9c1e79ba61f05258ee640010f9f1041c374fb0ad12f511213b329f7","size":12107960}
+{
+  "version": "0.11.5",
+  "releasedAt": "2026-12-25",
+  "notes": "Backup + restore Google Drive",
+  "downloadParts": [
+    "https://raw.githubusercontent.com/wsatriyadi/blogsai-server-version/main/app-linux-amd64.part-00",
+    "https://raw.githubusercontent.com/wsatriyadi/blogsai-server-version/main/app-linux-amd64.part-01",
+    "https://raw.githubusercontent.com/wsatriyadi/blogsai-server-version/main/app-linux-amd64.part-02",
+    "https://raw.githubusercontent.com/wsatriyadi/blogsai-server-version/main/app-linux-amd64.part-03",
+    "https://raw.githubusercontent.com/wsatriyadi/blogsai-server-version/main/app-linux-amd64.part-04",
+    "https://raw.githubusercontent.com/wsatriyadi/blogsai-server-version/main/app-linux-amd64.part-05",
+    "https://raw.githubusercontent.com/wsatriyadi/blogsai-server-version/main/app-linux-amd64.part-06",
+    "https://raw.githubusercontent.com/wsatriyadi/blogsai-server-version/main/app-linux-amd64.part-07",
+    "https://raw.githubusercontent.com/wsatriyadi/blogsai-server-version/main/app-linux-amd64.part-08",
+    "https://raw.githubusercontent.com/wsatriyadi/blogsai-server-version/main/app-linux-amd64.part-09"
+  ],
+  "sha256": "1aef19c2fc94931557131499c50b65e3fae58c0dac6b56e44e71122fd95968ea",
+  "size": 12173496
+}
